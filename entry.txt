@@ -1,0 +1,1 @@
+Looks good — except your diff deletes the only test that catches the bug this PR is supposed to fix.
